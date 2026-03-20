@@ -1,0 +1,6 @@
+@Ba_unihome_HostAddress = http://localhost:5027
+
+GET {{Ba_unihome_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

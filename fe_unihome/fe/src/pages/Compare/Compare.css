@@ -1,0 +1,220 @@
+.ahp-popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.ahp-popup {
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.ahp-popup-icon {
+    width: 48px;
+    height: 48px;
+    background: #eff6ff;
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+}
+
+.ahp-popup h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: var(--text-dark);
+}
+
+.ahp-popup p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.ahp-popup-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ahp-popup-actions button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* Compare Page Layout */
+.compare-page {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.compare-header h1 {
+    font-size: 28px;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.compare-header p {
+    color: var(--text-muted);
+    font-size: 15px;
+    max-width: 800px;
+}
+
+/* Empty State Table */
+.empty-state-table {
+    display: flex;
+    flex-direction: column;
+}
+
+.empty-state-table .criterion-row {
+    display: flex;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.empty-state-table .criterion-name {
+    width: 180px;
+    font-weight: 600;
+    color: #374151;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.empty-state-table .criterion-value {
+    flex: 1;
+    color: #9ca3af;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-room-placeholder {
+    flex: 1;
+    height: 160px;
+    background: #f9fafb;
+    border: 2px dashed #d1d5db;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.add-room-placeholder:hover {
+    border-color: var(--primary);
+    background: #eff6ff;
+}
+
+.add-room-placeholder .icon {
+    font-size: 28px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    transition: color 0.2s ease;
+}
+
+.add-room-placeholder:hover .icon {
+    color: var(--primary);
+}
+
+.add-room-placeholder .text {
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Sidebar Widgets */
+.sidebar-widget {
+    background: white;
+    border-radius: 8px;
+    padding: 24px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-widget h3 {
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+    color: var(--text-dark);
+}
+
+.widget-smart-analysis {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+}
+
+.widget-smart-analysis h3 {
+    color: #1e3a8a;
+}
+
+.btn-dashed {
+    width: 100%;
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #d1d5db;
+    background: transparent;
+    color: #4b5563;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-dashed:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background: #eff6ff;
+}
+
+/* AHP Progress Bar - For future populated state */
+.ahp-progress-container {
+    width: 100%;
+    height: 6px;
+    background: #e5e7eb;
+    border-radius: 4px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.ahp-progress-bar {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 4px;
+}

@@ -1,0 +1,284 @@
+/* AhpResults.css */
+.ahp-results-container {
+    padding: 32px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.results-title {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: #0f172a;
+}
+
+.results-subtitle {
+    font-size: 15px;
+    color: #475569;
+    margin-bottom: 32px;
+}
+
+.ahp-analysis-section {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.ahp-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2e8f0;
+}
+
+.ahp-matrix-card {
+    flex: 2;
+}
+
+.ahp-weights-card {
+    flex: 1;
+}
+
+.ahp-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.ahp-card-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.ahp-card-title svg {
+    color: #0ea5e9;
+}
+
+.cr-badge {
+    background-color: #f0fdf4;
+    color: #16a34a;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ahp-matrix-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ahp-matrix-table th,
+.ahp-matrix-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #f8fafc;
+}
+
+.ahp-matrix-table th {
+    font-weight: 600;
+    color: #475569;
+    font-size: 14px;
+}
+
+.ahp-matrix-table td:first-child {
+    font-weight: 600;
+    color: #1e293b;
+    text-align: left;
+}
+
+.ahp-matrix-table td {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.weights-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.weight-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.weight-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.weight-pct {
+    color: #0ea5e9;
+}
+
+.weight-bar-bg {
+    height: 8px;
+    background-color: #f1f5f9;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.weight-bar-fill {
+    height: 100%;
+    background-color: #0ea5e9;
+    border-radius: 4px;
+}
+
+.btn-adjust {
+    width: 100%;
+    padding: 10px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-adjust:hover {
+    background-color: #f1f5f9;
+}
+
+.recommended-rooms-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.btn-filter {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+}
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.match-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #10b981;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.heart-btn.light {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.heart-btn.light:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.btn-view-detail {
+    width: 100%;
+    padding: 10px;
+    background-color: #0ea5e9;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: auto;
+}
+
+.btn-view-detail:hover {
+    background-color: #0284c7;
+}
+
+.btn-load-more {
+    padding: 10px 24px;
+    background-color: white;
+    border: 1px solid #0ea5e9;
+    border-radius: 9999px;
+    color: #0ea5e9;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-load-more:hover {
+    background-color: #f0f9ff;
+}
+
+/* AHP rank rows */
+.ahp-rank-1-row td {
+    background: linear-gradient(90deg, #fffbeb, #fef3c7, #fff) !important;
+    font-weight: 700;
+}
+
+/* Match badge variants */
+.match-badge.gold {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+}
+
+.match-badge.silver {
+    background: linear-gradient(135deg, #94a3b8, #64748b);
+}
+
+.match-badge.bronze {
+    background: linear-gradient(135deg, #d97706, #b45309);
+}
+
+@media (max-width: 900px) {
+    .ahp-analysis-section {
+        flex-direction: column;
+    }
+    .room-grid {
+        grid-template-columns: 1fr;
+    }
+}
